@@ -6,3 +6,7 @@ elif temp<=35:
 else:
     print("Hot")
 
+calsius = int(input("Enter the temperature in celsius:"))
+fahrenheit = (celsius * 9/5) + 32
+print("The celsius degree in fahrenheit is:",fahrenheit)
+
